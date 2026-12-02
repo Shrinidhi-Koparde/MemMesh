@@ -1,0 +1,17 @@
+{
+  "total_cases": 220,
+  "ingestion_conflict_cases": 100,
+  "query_cases": 120,
+  "conflict_classification_accuracy": 1.0,
+  "retrieval_precision": 1.0,
+  "retrieval_recall": 1.0,
+  "temporal_accuracy": 1.0,
+  "multi_hop_accuracy": 1.0,
+  "provenance_accuracy": 1.0,
+  "abstention_accuracy": 1.0,
+  "avg_latency_ms": 9.783,
+  "max_latency_ms": 49.13,
+  "total_llm_calls": 0,
+  "peak_memory_mb": 1.61,
+  "total_runtime_seconds": 8.779
+}
